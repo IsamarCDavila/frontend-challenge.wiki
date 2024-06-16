@@ -45,5 +45,5 @@ Función Principal: Mostrar un resumen final con los datos del usuario y la info
 * Navegación de vuelta a Plans con el estado necesario para mantener la selección previa.
 
 ## URLs:
-Site: https://fastidious-stardust-dfb3ec.netlify.app/
+Site: https://seguros-rimac.netlify.app/
 Github: https://github.com/IsamarCDavila/frontend-challenge/
